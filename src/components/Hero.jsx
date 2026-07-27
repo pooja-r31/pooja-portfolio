@@ -5,7 +5,6 @@ const typingWords = [
   'Computer Science Engineer',
   'AI Enthusiast',
   'Full Stack Developer',
-  'Data Analytics Learner',
 ]
 
 export default function Hero() {
