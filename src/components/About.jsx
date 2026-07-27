@@ -73,7 +73,7 @@ export default function About() {
                 fontFamily: 'Inter, sans-serif',
                 color: '#CFCFD8', lineHeight: 1.9, fontSize: '1rem',
               }}>
-                My interests include <span style={{ color: '#FF2D95' }}>Artificial Intelligence</span>, <span style={{ color: '#D946EF' }}>Machine Learning</span>, <span style={{ color: '#8B5CF6' }}>Full Stack Development</span>, and <span style={{ color: '#EC4899' }}>Data Analytics</span>. I continuously learn modern technologies while building impactful software projects.
+                My interests include <span style={{ color: '#FF2D95' }}>Artificial Intelligence</span>, <span style={{ color: '#D946EF' }}>Machine Learning</span>, <span style={{ color: '#8B5CF6' }}>Full Stack Development</span>. I continuously learn modern technologies while building impactful software projects.
               </p>
             </div>
 
